@@ -6,7 +6,7 @@
 
 A museum that begins today and walks backwards. The sun leaves the hall, the windows go dark, and somewhere in the past a fire is lit in a cave. From there you follow the light all the way home.
 
-[Prompts](prompts.md) · [The logic](logic.md) · [The story](story.md) · [Screenshots](screenshots)
+[Prompts](prompts.md) · [The logic](logic.md) · [Pseudocode](pseudocode.md) · [The story](story.md) · [Screenshots](screenshots)
 
 </div>
 
@@ -18,6 +18,7 @@ A museum that begins today and walks backwards. The sun leaves the hall, the win
 |---|---|
 | [prompts.md](prompts.md) | 13 short prompts, one for every part of the design |
 | [logic.md](logic.md) | How 11 special things work, without any code |
+| [pseudocode.md](pseudocode.md) | The whole visit step by step, written like code, but not the source code |
 | [story.md](story.md) | The thoughts behind the look and the pace |
 | [screenshots](screenshots) | 13 pictures from a computer, 4 from a phone |
 
