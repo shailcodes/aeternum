@@ -43,6 +43,16 @@ There are no people in the picture. Hands on a cave wall, a chair by a window, c
 
 At the end, eleven trees grow out of the water. Ten of them carry a finished picture. The eleventh is the tallest, and it is empty. The walk looks back for a very long time, so it seemed right to end with something that has not happened yet.
 
+## The hard parts
+
+A walk without a single cut sounds simple. It was not.
+
+- **The light.** Our first halls were bright and flat. We went through them again, one by one, until each had its own sun and its own shadow.
+- **The doorways.** You should see the next hall long before you reach it, and never notice the moment you enter it. That took more patience than any of the halls.
+- **The calm.** Big rooms are heavy, and a heavy page stumbles. We looked for the weight piece by piece and took it out where nobody would miss it.
+
+If you noticed none of this on your walk, it worked.
+
 ## What this project taught us
 
 - Strong light is not the same as beautiful light. Too much of it washes the colours away.
